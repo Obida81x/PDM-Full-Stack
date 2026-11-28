@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+# built front-end (created by `npm run build`, uploaded to the host)
+backend/public/site/
+backend/public/admin/

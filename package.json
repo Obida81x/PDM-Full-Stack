@@ -1,0 +1,8 @@
+{
+  "name": "pdm",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix site install && npm --prefix dashboard install",
+    "build": "npm --prefix site run build && npm --prefix dashboard run build"
+  }
+}
